@@ -1,0 +1,92 @@
+{
+  "scenario_id": "loading-W07-20261206",
+  "title": "W07 石渚流动图书车大字书出车装载",
+  "run_date": "2026-12-06",
+  "batch_file": "shizhu-van-stop-slips-W07.json",
+  "description": "W07 班次出车前装载：用获批多项式朴素贝叶斯给 36 张待办便笺估大字阅读借书概率，按卡独立汇总各站缺册分布；封袋书按袋面站号锁定，库房短交后重排散书，隔周远站每站至少一册；封袋与短交并发、重试均由幂等台账保证不多装、不重复扣书。",
+  "policy": {
+    "objective": "minimize_expected_empty_handed_readers",
+    "far_interval_days": 14,
+    "floor_books": 1,
+    "tie_break": [
+      "far_first",
+      "route_order"
+    ],
+    "risk_thresholds": {
+      "high_p_shortage": 0.6,
+      "high_expected_shortage": 0.8,
+      "medium_p_shortage": 0.2,
+      "medium_expected_shortage": 0.3
+    }
+  },
+  "stations": [
+    {
+      "stop": "loop-1",
+      "name": "柳湾站",
+      "visit_interval_days": 7,
+      "order": 1
+    },
+    {
+      "stop": "loop-2",
+      "name": "石桥站",
+      "visit_interval_days": 7,
+      "order": 2
+    },
+    {
+      "stop": "loop-3",
+      "name": "白鹭洲站",
+      "visit_interval_days": 14,
+      "order": 3
+    },
+    {
+      "stop": "loop-4",
+      "name": "青溪站",
+      "visit_interval_days": 7,
+      "order": 4
+    },
+    {
+      "stop": "loop-5",
+      "name": "北岭站",
+      "visit_interval_days": 14,
+      "order": 5
+    },
+    {
+      "stop": "loop-6",
+      "name": "柳镇站",
+      "visit_interval_days": 7,
+      "order": 6
+    }
+  ],
+  "bags": [
+    {
+      "bag_id": "BG-W07-01",
+      "station": "loop-1",
+      "books": 2,
+      "idempotency_key": "bag:BG-W07-01"
+    },
+    {
+      "bag_id": "BG-W07-02",
+      "station": "loop-3",
+      "books": 1,
+      "idempotency_key": "bag:BG-W07-02"
+    },
+    {
+      "bag_id": "BG-W07-03",
+      "station": "loop-4",
+      "books": 2,
+      "idempotency_key": "bag:BG-W07-03"
+    },
+    {
+      "bag_id": "BG-W07-04",
+      "station": "loop-6",
+      "books": 1,
+      "idempotency_key": "bag:BG-W07-04"
+    }
+  ],
+  "inventory": {
+    "planned_books": 14,
+    "delivered_books": 11,
+    "short_units": 3,
+    "note": "库房本批计划交大字书 14 册（其中 6 册已封入 4 个站袋、8 册为散书）；库房短交 3 册，实际到车 11 册 = 封袋 6 + 散书 5，散书按新预算重排。"
+  }
+}

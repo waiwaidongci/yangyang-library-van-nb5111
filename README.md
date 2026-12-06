@@ -77,6 +77,34 @@ curl --fail http://127.0.0.1:18296/api/auth/login \
 `capacity` 表示可拨打的回电次数。先为各候选站点排一张便笺，同一轮按下一次到站剩余时间排序。
 可比较容量 0 与 5 的返回值，核对未排回电、各站分配和直接交接箱数量。
 
+## 大字书装车出车前回读
+
+审批通过的分类器还用于下一程：一张大字阅读便笺兑一册大字书。`src/domain/borrow_probability.py` 复用同一套固定种子的多项式朴素贝叶斯流程（25% 分层留出、宏平均 F1 ≥ 0.78 门槛、再用全部确认件拟合），取每张待办卡的 `accessible-reading` 后验作为该卡独立的借书概率 `p_i`。
+
+`src/domain/loading.py` 按卡独立汇总各站需求 `D_s = Σ Bernoulli(p_i)`，用泊松-二项卷积精确计算 `K_s = max(0, D_s - a_s)` 的缺册分布与风险；分配规则为：
+
+1. **封袋锁定**：封袋书只能送袋面写明的站，袋内册数计入该站锁定装车数，不参与散书重排。
+2. **远站底线**：`visit_interval_days >= 14` 的隔周远站，封袋+散书合计至少 1 册。
+3. **少空手**：剩余散书逐册分给边际减缺最大的站，`Δ(a)=P(D>a)`（期望缺册是离散凸函数，该贪心即期望空手读者数 `Σ E[K_s]` 的精确最优）；同值先远站、再按 `order` 线路顺序。
+4. **短交重排**：库房短交只压缩散书预算（W07 情景计划 14 册、实交 11 册 = 封袋 6 + 散书 5），封袋不动，按新预算重跑分配，并在报告中给出计划/实际对照。
+5. **并发与重试**：`src/domain/packing.py` 的 `PackingLedger` 用锁内检查-提交保证封袋与短交并发时 `已扣 ≤ 容量`；每个扣书动作带幂等键，重试同键同载荷只回放不重复扣书，同键异载荷报冲突。
+
+W07 出车情景（六个 `loop-*` 站，loop-3/loop-5 为隔周远站，四个封袋）固化在 `src/domain/loading_fixture.py`。生成出车前回读（JSON + Markdown + 台账日志）：
+
+```bash
+cd backend
+python -m scripts.plan_loading
+# 也可直接运行：python scripts/plan_loading.py
+```
+
+产物写入 `backend/data/`：`loading-scenario-W07.json`（情景输入）、`departure-readback-W07.json`（按站封袋/待装册数、缺册分布、风险等级、逐条理由、短交对照、不变式、台账）、`departure-readback-W07.md`（司机/协调员回读文档）、`packing-journal-W07.json`（幂等扣书日志与并发自检）。也可用自定义情景与观测：`python scripts/plan_loading.py --scenario path/to/scenario.json --rows-json path/to/rows.json --out-dir out/`。
+
+服务运行时同样提供只读接口（不依赖数据库）：`GET /api/loading/departure-readback` 返回完整报告，`GET /api/loading/departure-readback.md` 返回 Markdown 回读；`/api/workflow` 列出这两个路由。领域逻辑与并发台账由 `backend/tests/test_loading.py` 覆盖（含与暴力枚举对照的泊松-二项分布、贪心与全枚举最优性、线程并发不超装、重试去重、CLI 产物与路由）：
+
+```bash
+cd backend && python -m pytest tests -q
+```
+
 ## 观测与算法
 
 每行均需提供批次内唯一的 `id`。范围、参数默认值和错误由 `/api/workflow` 与 API 共同约束。

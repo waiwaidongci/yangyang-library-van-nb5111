@@ -1,0 +1,1858 @@
+{
+  "report_schema": "shizhu-large-print-loading-readback/v1",
+  "scenario_id": "loading-W07-20261206",
+  "title": "W07 石渚流动图书车大字书出车装载",
+  "run_date": "2026-12-06",
+  "batch_file": "shizhu-van-stop-slips-W07.json",
+  "classifier": {
+    "classifier": "多项式朴素贝叶斯（加一平滑）",
+    "metric_name": "holdout_macro_f1",
+    "holdout_macro_f1": 1.0,
+    "approval_threshold": 0.78,
+    "approved": true,
+    "holdout_seed": 1947,
+    "smoothing": 1.0,
+    "review_confidence": 0.8,
+    "verified_slips": 144,
+    "holdout_slips": 36,
+    "pending_cards": 36,
+    "large_print_inbox": "accessible-reading",
+    "cards": [
+      {
+        "id": "van-145",
+        "stop": "loop-1",
+        "minutes_to_service": 193,
+        "p_borrow": 3.4310228292141336e-07,
+        "route_probabilities": {
+          "schedule-change": 0.26955446284547663,
+          "return-handoff": 0.7304451940522422,
+          "accessible-reading": 3.4310228292141336e-07
+        },
+        "top_route": "return-handoff",
+        "top_confidence": 0.7304451940522422,
+        "review": true
+      },
+      {
+        "id": "van-146",
+        "stop": "loop-1",
+        "minutes_to_service": 165,
+        "p_borrow": 0.6503230745838059,
+        "route_probabilities": {
+          "schedule-change": 2.08153196895927e-06,
+          "return-handoff": 0.34967484388422665,
+          "accessible-reading": 0.6503230745838059
+        },
+        "top_route": "accessible-reading",
+        "top_confidence": 0.6503230745838059,
+        "review": true
+      },
+      {
+        "id": "van-147",
+        "stop": "loop-1",
+        "minutes_to_service": 1157,
+        "p_borrow": 0.9999015449278819,
+        "route_probabilities": {
+          "schedule-change": 9.038987196300788e-05,
+          "return-handoff": 8.065200154476177e-06,
+          "accessible-reading": 0.9999015449278819
+        },
+        "top_route": "accessible-reading",
+        "top_confidence": 0.9999015449278819,
+        "review": false
+      },
+      {
+        "id": "van-148",
+        "stop": "loop-2",
+        "minutes_to_service": 116,
+        "p_borrow": 6.696456040219867e-11,
+        "route_probabilities": {
+          "schedule-change": 0.9999999855163609,
+          "return-handoff": 1.4416675524076677e-08,
+          "accessible-reading": 6.696456040219867e-11
+        },
+        "top_route": "schedule-change",
+        "top_confidence": 0.9999999855163609,
+        "review": false
+      },
+      {
+        "id": "van-149",
+        "stop": "loop-2",
+        "minutes_to_service": 925,
+        "p_borrow": 0.6503230745838059,
+        "route_probabilities": {
+          "schedule-change": 2.08153196895927e-06,
+          "return-handoff": 0.34967484388422665,
+          "accessible-reading": 0.6503230745838059
+        },
+        "top_route": "accessible-reading",
+        "top_confidence": 0.6503230745838059,
+        "review": true
+      },
+      {
+        "id": "van-150",
+        "stop": "loop-2",
+        "minutes_to_service": 234,
+        "p_borrow": 0.39156034788513244,
+        "route_probabilities": {
+          "schedule-change": 0.6084383135392882,
+          "return-handoff": 1.3385755785184317e-06,
+          "accessible-reading": 0.39156034788513244
+        },
+        "top_route": "schedule-change",
+        "top_confidence": 0.6084383135392882,
+        "review": true
+      },
+      {
+        "id": "van-151",
+        "stop": "loop-3",
+        "minutes_to_service": 502,
+        "p_borrow": 2.4670879373732703e-06,
+        "route_probabilities": {
+          "schedule-change": 0.9999972152047769,
+          "return-handoff": 3.1770728675559887e-07,
+          "accessible-reading": 2.4670879373732703e-06
+        },
+        "top_route": "schedule-change",
+        "top_confidence": 0.9999972152047769,
+        "review": false
+      },
+      {
+        "id": "van-152",
+        "stop": "loop-3",
+        "minutes_to_service": 259,
+        "p_borrow": 3.236545847552715e-07,
+        "route_probabilities": {
+          "schedule-change": 6.895062947776618e-07,
+          "return-handoff": 0.999998986839122,
+          "accessible-reading": 3.236545847552715e-07
+        },
+        "top_route": "return-handoff",
+        "top_confidence": 0.999998986839122,
+        "review": false
+      },
+      {
+        "id": "van-153",
+        "stop": "loop-3",
+        "minutes_to_service": 193,
+        "p_borrow": 0.39156034788513244,
+        "route_probabilities": {
+          "schedule-change": 0.6084383135392882,
+          "return-handoff": 1.3385755785184317e-06,
+          "accessible-reading": 0.39156034788513244
+        },
+        "top_route": "schedule-change",
+        "top_confidence": 0.6084383135392882,
+        "review": true
+      },
+      {
+        "id": "van-154",
+        "stop": "loop-4",
+        "minutes_to_service": 947,
+        "p_borrow": 3.4310228292141336e-07,
+        "route_probabilities": {
+          "schedule-change": 0.26955446284547663,
+          "return-handoff": 0.7304451940522422,
+          "accessible-reading": 3.4310228292141336e-07
+        },
+        "top_route": "return-handoff",
+        "top_confidence": 0.7304451940522422,
+        "review": true
+      },
+      {
+        "id": "van-155",
+        "stop": "loop-4",
+        "minutes_to_service": 158,
+        "p_borrow": 1.6909407150360882e-09,
+        "route_probabilities": {
+          "schedule-change": 4.2637080163968904e-07,
+          "return-handoff": 0.9999995719382567,
+          "accessible-reading": 1.6909407150360882e-09
+        },
+        "top_route": "return-handoff",
+        "top_confidence": 0.9999995719382567,
+        "review": false
+      },
+      {
+        "id": "van-156",
+        "stop": "loop-4",
+        "minutes_to_service": 60,
+        "p_borrow": 0.999999996781888,
+        "route_probabilities": {
+          "schedule-change": 3.1895937572237814e-09,
+          "return-handoff": 2.8516636394210872e-11,
+          "accessible-reading": 0.999999996781888
+        },
+        "top_route": "accessible-reading",
+        "top_confidence": 0.999999996781888,
+        "review": false
+      },
+      {
+        "id": "van-157",
+        "stop": "loop-5",
+        "minutes_to_service": 1026,
+        "p_borrow": 3.4310228292141336e-07,
+        "route_probabilities": {
+          "schedule-change": 0.26955446284547663,
+          "return-handoff": 0.7304451940522422,
+          "accessible-reading": 3.4310228292141336e-07
+        },
+        "top_route": "return-handoff",
+        "top_confidence": 0.7304451940522422,
+        "review": true
+      },
+      {
+        "id": "van-158",
+        "stop": "loop-5",
+        "minutes_to_service": 574,
+        "p_borrow": 0.6503230745838059,
+        "route_probabilities": {
+          "schedule-change": 2.08153196895927e-06,
+          "return-handoff": 0.34967484388422665,
+          "accessible-reading": 0.6503230745838059
+        },
+        "top_route": "accessible-reading",
+        "top_confidence": 0.6503230745838059,
+        "review": true
+      },
+      {
+        "id": "van-159",
+        "stop": "loop-5",
+        "minutes_to_service": 969,
+        "p_borrow": 0.999980565482635,
+        "route_probabilities": {
+          "schedule-change": 1.8096108368472796e-05,
+          "return-handoff": 1.3384089972168047e-06,
+          "accessible-reading": 0.999980565482635
+        },
+        "top_route": "accessible-reading",
+        "top_confidence": 0.999980565482635,
+        "review": false
+      },
+      {
+        "id": "van-160",
+        "stop": "loop-6",
+        "minutes_to_service": 1090,
+        "p_borrow": 7.238072714600455e-11,
+        "route_probabilities": {
+          "schedule-change": 0.9999999969791631,
+          "return-handoff": 2.9484575719533648e-09,
+          "accessible-reading": 7.238072714600455e-11
+        },
+        "top_route": "schedule-change",
+        "top_confidence": 0.9999999969791631,
+        "review": false
+      },
+      {
+        "id": "van-161",
+        "stop": "loop-6",
+        "minutes_to_service": 259,
+        "p_borrow": 0.6503230745838059,
+        "route_probabilities": {
+          "schedule-change": 2.08153196895927e-06,
+          "return-handoff": 0.34967484388422665,
+          "accessible-reading": 0.6503230745838059
+        },
+        "top_route": "accessible-reading",
+        "top_confidence": 0.6503230745838059,
+        "review": true
+      },
+      {
+        "id": "van-162",
+        "stop": "loop-6",
+        "minutes_to_service": 310,
+        "p_borrow": 0.39156034788513244,
+        "route_probabilities": {
+          "schedule-change": 0.6084383135392882,
+          "return-handoff": 1.3385755785184317e-06,
+          "accessible-reading": 0.39156034788513244
+        },
+        "top_route": "schedule-change",
+        "top_confidence": 0.6084383135392882,
+        "review": true
+      },
+      {
+        "id": "van-163",
+        "stop": "loop-1",
+        "minutes_to_service": 131,
+        "p_borrow": 1.04936409348041e-08,
+        "route_probabilities": {
+          "schedule-change": 0.9999998990972381,
+          "return-handoff": 9.04091196376478e-08,
+          "accessible-reading": 1.04936409348041e-08
+        },
+        "top_route": "schedule-change",
+        "top_confidence": 0.9999998990972381,
+        "review": false
+      },
+      {
+        "id": "van-164",
+        "stop": "loop-1",
+        "minutes_to_service": 1078,
+        "p_borrow": 6.297138614154139e-09,
+        "route_probabilities": {
+          "schedule-change": 4.572834390565926e-08,
+          "return-handoff": 0.999999947974517,
+          "accessible-reading": 6.297138614154139e-09
+        },
+        "top_route": "return-handoff",
+        "top_confidence": 0.999999947974517,
+        "review": false
+      },
+      {
+        "id": "van-165",
+        "stop": "loop-1",
+        "minutes_to_service": 146,
+        "p_borrow": 0.39156034788513244,
+        "route_probabilities": {
+          "schedule-change": 0.6084383135392882,
+          "return-handoff": 1.3385755785184317e-06,
+          "accessible-reading": 0.39156034788513244
+        },
+        "top_route": "schedule-change",
+        "top_confidence": 0.6084383135392882,
+        "review": true
+      },
+      {
+        "id": "van-166",
+        "stop": "loop-2",
+        "minutes_to_service": 959,
+        "p_borrow": 3.4310228292141336e-07,
+        "route_probabilities": {
+          "schedule-change": 0.26955446284547663,
+          "return-handoff": 0.7304451940522422,
+          "accessible-reading": 3.4310228292141336e-07
+        },
+        "top_route": "return-handoff",
+        "top_confidence": 0.7304451940522422,
+        "review": true
+      },
+      {
+        "id": "van-167",
+        "stop": "loop-2",
+        "minutes_to_service": 153,
+        "p_borrow": 0.005416172911555938,
+        "route_probabilities": {
+          "schedule-change": 0.00847265080856854,
+          "return-handoff": 0.9861111762798764,
+          "accessible-reading": 0.005416172911555938
+        },
+        "top_route": "return-handoff",
+        "top_confidence": 0.9861111762798764,
+        "review": false
+      },
+      {
+        "id": "van-168",
+        "stop": "loop-2",
+        "minutes_to_service": 104,
+        "p_borrow": 0.9999999993009041,
+        "route_probabilities": {
+          "schedule-change": 6.677828749833728e-10,
+          "return-handoff": 3.1312049025705206e-11,
+          "accessible-reading": 0.9999999993009041
+        },
+        "top_route": "accessible-reading",
+        "top_confidence": 0.9999999993009041,
+        "review": false
+      },
+      {
+        "id": "van-169",
+        "stop": "loop-3",
+        "minutes_to_service": 332,
+        "p_borrow": 3.4310228292141336e-07,
+        "route_probabilities": {
+          "schedule-change": 0.26955446284547663,
+          "return-handoff": 0.7304451940522422,
+          "accessible-reading": 3.4310228292141336e-07
+        },
+        "top_route": "return-handoff",
+        "top_confidence": 0.7304451940522422,
+        "review": true
+      },
+      {
+        "id": "van-170",
+        "stop": "loop-3",
+        "minutes_to_service": 379,
+        "p_borrow": 0.6503230745838059,
+        "route_probabilities": {
+          "schedule-change": 2.08153196895927e-06,
+          "return-handoff": 0.34967484388422665,
+          "accessible-reading": 0.6503230745838059
+        },
+        "top_route": "accessible-reading",
+        "top_confidence": 0.6503230745838059,
+        "review": true
+      },
+      {
+        "id": "van-171",
+        "stop": "loop-3",
+        "minutes_to_service": 979,
+        "p_borrow": 0.9999999955865135,
+        "route_probabilities": {
+          "schedule-change": 7.631614263500667e-10,
+          "return-handoff": 3.6503247528051396e-09,
+          "accessible-reading": 0.9999999955865135
+        },
+        "top_route": "accessible-reading",
+        "top_confidence": 0.9999999955865135,
+        "review": false
+      },
+      {
+        "id": "van-172",
+        "stop": "loop-4",
+        "minutes_to_service": 306,
+        "p_borrow": 2.824883102617655e-08,
+        "route_probabilities": {
+          "schedule-change": 0.9999987394686181,
+          "return-handoff": 1.232282550293967e-06,
+          "accessible-reading": 2.824883102617655e-08
+        },
+        "top_route": "schedule-change",
+        "top_confidence": 0.9999987394686181,
+        "review": false
+      },
+      {
+        "id": "van-173",
+        "stop": "loop-4",
+        "minutes_to_service": 76,
+        "p_borrow": 0.6503230745838059,
+        "route_probabilities": {
+          "schedule-change": 2.08153196895927e-06,
+          "return-handoff": 0.34967484388422665,
+          "accessible-reading": 0.6503230745838059
+        },
+        "top_route": "accessible-reading",
+        "top_confidence": 0.6503230745838059,
+        "review": true
+      },
+      {
+        "id": "van-174",
+        "stop": "loop-4",
+        "minutes_to_service": 743,
+        "p_borrow": 0.39156034788513244,
+        "route_probabilities": {
+          "schedule-change": 0.6084383135392882,
+          "return-handoff": 1.3385755785184317e-06,
+          "accessible-reading": 0.39156034788513244
+        },
+        "top_route": "schedule-change",
+        "top_confidence": 0.6084383135392882,
+        "review": true
+      },
+      {
+        "id": "van-175",
+        "stop": "loop-5",
+        "minutes_to_service": 1188,
+        "p_borrow": 5.139496716660996e-07,
+        "route_probabilities": {
+          "schedule-change": 0.9999920875033023,
+          "return-handoff": 7.398547026849394e-06,
+          "accessible-reading": 5.139496716660996e-07
+        },
+        "top_route": "schedule-change",
+        "top_confidence": 0.9999920875033023,
+        "review": false
+      },
+      {
+        "id": "van-176",
+        "stop": "loop-5",
+        "minutes_to_service": 826,
+        "p_borrow": 0.00015049207865431088,
+        "route_probabilities": {
+          "schedule-change": 0.006098408263797982,
+          "return-handoff": 0.993751099657549,
+          "accessible-reading": 0.00015049207865431088
+        },
+        "top_route": "return-handoff",
+        "top_confidence": 0.993751099657549,
+        "review": false
+      },
+      {
+        "id": "van-177",
+        "stop": "loop-5",
+        "minutes_to_service": 253,
+        "p_borrow": 0.39156034788513244,
+        "route_probabilities": {
+          "schedule-change": 0.6084383135392882,
+          "return-handoff": 1.3385755785184317e-06,
+          "accessible-reading": 0.39156034788513244
+        },
+        "top_route": "schedule-change",
+        "top_confidence": 0.6084383135392882,
+        "review": true
+      },
+      {
+        "id": "van-178",
+        "stop": "loop-6",
+        "minutes_to_service": 1041,
+        "p_borrow": 3.4310228292141336e-07,
+        "route_probabilities": {
+          "schedule-change": 0.26955446284547663,
+          "return-handoff": 0.7304451940522422,
+          "accessible-reading": 3.4310228292141336e-07
+        },
+        "top_route": "return-handoff",
+        "top_confidence": 0.7304451940522422,
+        "review": true
+      },
+      {
+        "id": "van-179",
+        "stop": "loop-6",
+        "minutes_to_service": 85,
+        "p_borrow": 2.6970148705084786e-09,
+        "route_probabilities": {
+          "schedule-change": 4.42769904644632e-09,
+          "return-handoff": 0.999999992875285,
+          "accessible-reading": 2.6970148705084786e-09
+        },
+        "top_route": "return-handoff",
+        "top_confidence": 0.999999992875285,
+        "review": false
+      },
+      {
+        "id": "van-180",
+        "stop": "loop-6",
+        "minutes_to_service": 522,
+        "p_borrow": 0.9999990715528828,
+        "route_probabilities": {
+          "schedule-change": 6.38536101275936e-07,
+          "return-handoff": 2.89911014748937e-07,
+          "accessible-reading": 0.9999990715528828
+        },
+        "top_route": "accessible-reading",
+        "top_confidence": 0.9999990715528828,
+        "review": false
+      }
+    ]
+  },
+  "approval": {
+    "metric": "holdout_macro_f1",
+    "value": 1.0,
+    "threshold": 0.78,
+    "approved": true
+  },
+  "inventory": {
+    "planned_books": 14,
+    "delivered_books": 11,
+    "short_units": 3,
+    "note": "库房本批计划交大字书 14 册（其中 6 册已封入 4 个站袋、8 册为散书）；库房短交 3 册，实际到车 11 册 = 封袋 6 + 散书 5，散书按新预算重排。"
+  },
+  "policy": {
+    "floor_books_per_protected_stop": 1,
+    "far_interval_days": 14,
+    "risk_thresholds": {
+      "high_p_shortage": 0.6,
+      "high_expected_shortage": 0.8,
+      "medium_p_shortage": 0.2,
+      "medium_expected_shortage": 0.3
+    },
+    "tie_break": [
+      "far_first",
+      "route_order"
+    ],
+    "objective": "minimize expected empty-handed readers = sum_s E[max(0, D_s - a_s)]"
+  },
+  "short_delivery_replan": {
+    "event": "warehouse_short_delivery",
+    "planned_books": 14,
+    "delivered_books": 11,
+    "short_units": 3,
+    "sealed_books_untouched": 6,
+    "planned_loose_budget": 8,
+    "final_loose_budget": 5,
+    "loose_books_rearranged": 3,
+    "station_changes": [
+      {
+        "stop": "loop-2",
+        "name": "石桥站",
+        "planned_loose": 3,
+        "final_loose": 2,
+        "loose_delta": -1,
+        "planned_total": 3,
+        "final_total": 2
+      },
+      {
+        "stop": "loop-5",
+        "name": "北岭站",
+        "planned_loose": 3,
+        "final_loose": 2,
+        "loose_delta": -1,
+        "planned_total": 3,
+        "final_total": 2
+      },
+      {
+        "stop": "loop-6",
+        "name": "柳镇站",
+        "planned_loose": 1,
+        "final_loose": 0,
+        "loose_delta": -1,
+        "planned_total": 2,
+        "final_total": 1
+      }
+    ],
+    "planned_expected_shortage": 1.01996,
+    "final_expected_shortage": 2.319445,
+    "added_expected_shortage_after_shortfall": 1.299485,
+    "action": "封袋不动；按获批分类器概率对剩余散书重新跑边际减缺分配"
+  },
+  "stations": [
+    {
+      "stop": "loop-1",
+      "name": "柳湾站",
+      "visit_interval_days": 7,
+      "far_biweekly": false,
+      "protected_floor_books": 0,
+      "bags": [
+        {
+          "bag_id": "BG-W07-01",
+          "books": 2,
+          "station": "loop-1",
+          "idempotency_key": "bag:BG-W07-01"
+        }
+      ],
+      "sealed_books": 2,
+      "loose_books_to_pack": 0,
+      "total_books_loaded": 2,
+      "card_count": 6,
+      "cards": [
+        {
+          "id": "van-145",
+          "p_borrow": 0.0,
+          "top_route": "return-handoff",
+          "top_confidence": 0.730445,
+          "review": true
+        },
+        {
+          "id": "van-146",
+          "p_borrow": 0.650323,
+          "top_route": "accessible-reading",
+          "top_confidence": 0.650323,
+          "review": true
+        },
+        {
+          "id": "van-147",
+          "p_borrow": 0.999902,
+          "top_route": "accessible-reading",
+          "top_confidence": 0.999902,
+          "review": false
+        },
+        {
+          "id": "van-163",
+          "p_borrow": 0.0,
+          "top_route": "schedule-change",
+          "top_confidence": 1.0,
+          "review": false
+        },
+        {
+          "id": "van-164",
+          "p_borrow": 0.0,
+          "top_route": "return-handoff",
+          "top_confidence": 1.0,
+          "review": false
+        },
+        {
+          "id": "van-165",
+          "p_borrow": 0.39156,
+          "top_route": "schedule-change",
+          "top_confidence": 0.608438,
+          "review": true
+        }
+      ],
+      "demand": {
+        "expected_demand": 2.041785,
+        "distribution_note": "D_s ~ PoissonBinomial(p_i), cards independent"
+      },
+      "shortage_risk": {
+        "risk_level": "medium",
+        "risk_level_label": "中",
+        "thresholds": {
+          "high_p_shortage": 0.6,
+          "high_expected_shortage": 0.8,
+          "medium_p_shortage": 0.2,
+          "medium_expected_shortage": 0.3
+        },
+        "shortage_distribution": [
+          {
+            "shortage": 0,
+            "probability": 0.745384
+          },
+          {
+            "shortage": 1,
+            "probability": 0.254616
+          },
+          {
+            "shortage": 2,
+            "probability": 0.0
+          },
+          {
+            "shortage": 3,
+            "probability": 0.0
+          },
+          {
+            "shortage": 4,
+            "probability": 0.0
+          }
+        ],
+        "p_shortage": 0.254616,
+        "p_two_or_more_short": 0.0,
+        "expected_shortage": 0.254616,
+        "expected_empty_handed_readers": 0.254616,
+        "p_no_shortage": 0.745384
+      },
+      "allocation_steps": [],
+      "rationale": [
+        "封袋 2 册：BG-W07-01（2册），袋面站号均为 loop-1（柳湾站），封袋书只能送袋上写的站，已作为锁定册数计入，不参与散书重排。",
+        "缺书风险（各卡独立伯努利汇总）：缺1册概率 0.2546；P(至少缺1册)=0.2546，P(缺≥2册)=0.0000，期望缺书 0.2546 册；风险等级：中。"
+      ]
+    },
+    {
+      "stop": "loop-2",
+      "name": "石桥站",
+      "visit_interval_days": 7,
+      "far_biweekly": false,
+      "protected_floor_books": 0,
+      "bags": [],
+      "sealed_books": 0,
+      "loose_books_to_pack": 2,
+      "total_books_loaded": 2,
+      "card_count": 6,
+      "cards": [
+        {
+          "id": "van-148",
+          "p_borrow": 0.0,
+          "top_route": "schedule-change",
+          "top_confidence": 1.0,
+          "review": false
+        },
+        {
+          "id": "van-149",
+          "p_borrow": 0.650323,
+          "top_route": "accessible-reading",
+          "top_confidence": 0.650323,
+          "review": true
+        },
+        {
+          "id": "van-150",
+          "p_borrow": 0.39156,
+          "top_route": "schedule-change",
+          "top_confidence": 0.608438,
+          "review": true
+        },
+        {
+          "id": "van-166",
+          "p_borrow": 0.0,
+          "top_route": "return-handoff",
+          "top_confidence": 0.730445,
+          "review": true
+        },
+        {
+          "id": "van-167",
+          "p_borrow": 0.005416,
+          "top_route": "return-handoff",
+          "top_confidence": 0.986111,
+          "review": false
+        },
+        {
+          "id": "van-168",
+          "p_borrow": 1.0,
+          "top_route": "accessible-reading",
+          "top_confidence": 1.0,
+          "review": false
+        }
+      ],
+      "demand": {
+        "expected_demand": 2.0473,
+        "distribution_note": "D_s ~ PoissonBinomial(p_i), cards independent"
+      },
+      "shortage_risk": {
+        "risk_level": "medium",
+        "risk_level_label": "中",
+        "thresholds": {
+          "high_p_shortage": 0.6,
+          "high_expected_shortage": 0.8,
+          "medium_p_shortage": 0.2,
+          "medium_expected_shortage": 0.3
+        },
+        "shortage_distribution": [
+          {
+            "shortage": 0,
+            "probability": 0.742474
+          },
+          {
+            "shortage": 1,
+            "probability": 0.256146
+          },
+          {
+            "shortage": 2,
+            "probability": 0.001379
+          },
+          {
+            "shortage": 3,
+            "probability": 0.0
+          },
+          {
+            "shortage": 4,
+            "probability": 0.0
+          }
+        ],
+        "p_shortage": 0.257526,
+        "p_two_or_more_short": 0.001379,
+        "expected_shortage": 0.258904,
+        "expected_empty_handed_readers": 0.258904,
+        "p_no_shortage": 0.742474
+      },
+      "allocation_steps": [
+        {
+          "phase": "marginal_greedy",
+          "station": "loop-2",
+          "unit": 2,
+          "greedy_unit": 1,
+          "marginal_gain": 1.0,
+          "all_gains": {
+            "loop-1": 0.254616,
+            "loop-2": 1.0,
+            "loop-3": 0.787243,
+            "loop-4": 0.254641,
+            "loop-5": 0.787265,
+            "loop-6": 0.787242
+          },
+          "load_before": 0,
+          "load_after": 1,
+          "rule": "边际减缺最大：Δ(a)=P(D>a) 最大者得下一册；同值先远站、再按线路顺序"
+        },
+        {
+          "phase": "marginal_greedy",
+          "station": "loop-2",
+          "unit": 3,
+          "greedy_unit": 2,
+          "marginal_gain": 0.788395,
+          "all_gains": {
+            "loop-1": 0.254616,
+            "loop-2": 0.788395,
+            "loop-3": 0.787243,
+            "loop-4": 0.254641,
+            "loop-5": 0.787265,
+            "loop-6": 0.787242
+          },
+          "load_before": 1,
+          "load_after": 2,
+          "rule": "边际减缺最大：Δ(a)=P(D>a) 最大者得下一册；同值先远站、再按线路顺序"
+        }
+      ],
+      "rationale": [
+        "本站无封袋，0 册封袋数为 0，全部待装册来自散书重排。",
+        "待装散书第 1 本按边际减缺最大原则分配：装入前本站共 0 册，该册平均可减少 1.0000 名空手读者（=P(D>0)），在本轮各站候选中收益最大（同值时远站/线路顺序优先）。",
+        "待装散书第 2 本按边际减缺最大原则分配：装入前本站共 1 册，该册平均可减少 0.7884 名空手读者（=P(D>1)），在本轮各站候选中收益最大（同值时远站/线路顺序优先）。",
+        "缺书风险（各卡独立伯努利汇总）：缺1册概率 0.2561，缺2册概率 0.0014；P(至少缺1册)=0.2575，P(缺≥2册)=0.0014，期望缺书 0.2589 册；风险等级：中。"
+      ]
+    },
+    {
+      "stop": "loop-3",
+      "name": "白鹭洲站",
+      "visit_interval_days": 14,
+      "far_biweekly": true,
+      "protected_floor_books": 1,
+      "bags": [
+        {
+          "bag_id": "BG-W07-02",
+          "books": 1,
+          "station": "loop-3",
+          "idempotency_key": "bag:BG-W07-02"
+        }
+      ],
+      "sealed_books": 1,
+      "loose_books_to_pack": 1,
+      "total_books_loaded": 2,
+      "card_count": 6,
+      "cards": [
+        {
+          "id": "van-151",
+          "p_borrow": 2e-06,
+          "top_route": "schedule-change",
+          "top_confidence": 0.999997,
+          "review": false
+        },
+        {
+          "id": "van-152",
+          "p_borrow": 0.0,
+          "top_route": "return-handoff",
+          "top_confidence": 0.999999,
+          "review": false
+        },
+        {
+          "id": "van-153",
+          "p_borrow": 0.39156,
+          "top_route": "schedule-change",
+          "top_confidence": 0.608438,
+          "review": true
+        },
+        {
+          "id": "van-169",
+          "p_borrow": 0.0,
+          "top_route": "return-handoff",
+          "top_confidence": 0.730445,
+          "review": true
+        },
+        {
+          "id": "van-170",
+          "p_borrow": 0.650323,
+          "top_route": "accessible-reading",
+          "top_confidence": 0.650323,
+          "review": true
+        },
+        {
+          "id": "van-171",
+          "p_borrow": 1.0,
+          "top_route": "accessible-reading",
+          "top_confidence": 1.0,
+          "review": false
+        }
+      ],
+      "demand": {
+        "expected_demand": 2.041887,
+        "distribution_note": "D_s ~ PoissonBinomial(p_i), cards independent"
+      },
+      "shortage_risk": {
+        "risk_level": "medium",
+        "risk_level_label": "中",
+        "thresholds": {
+          "high_p_shortage": 0.6,
+          "high_expected_shortage": 0.8,
+          "medium_p_shortage": 0.2,
+          "medium_expected_shortage": 0.3
+        },
+        "shortage_distribution": [
+          {
+            "shortage": 0,
+            "probability": 0.745358
+          },
+          {
+            "shortage": 1,
+            "probability": 0.254642
+          },
+          {
+            "shortage": 2,
+            "probability": 1e-06
+          },
+          {
+            "shortage": 3,
+            "probability": 0.0
+          },
+          {
+            "shortage": 4,
+            "probability": 0.0
+          }
+        ],
+        "p_shortage": 0.254642,
+        "p_two_or_more_short": 1e-06,
+        "expected_shortage": 0.254644,
+        "expected_empty_handed_readers": 0.254644,
+        "p_no_shortage": 0.745358
+      },
+      "allocation_steps": [
+        {
+          "phase": "marginal_greedy",
+          "station": "loop-3",
+          "unit": 5,
+          "greedy_unit": 4,
+          "marginal_gain": 0.787243,
+          "all_gains": {
+            "loop-1": 0.254616,
+            "loop-2": 0.257526,
+            "loop-3": 0.787243,
+            "loop-4": 0.254641,
+            "loop-5": 0.254716,
+            "loop-6": 0.787242
+          },
+          "load_before": 1,
+          "load_after": 2,
+          "rule": "边际减缺最大：Δ(a)=P(D>a) 最大者得下一册；同值先远站、再按线路顺序"
+        }
+      ],
+      "rationale": [
+        "封袋 1 册：BG-W07-02（1册），袋面站号均为 loop-3（白鹭洲站），封袋书只能送袋上写的站，已作为锁定册数计入，不参与散书重排。",
+        "本站为隔周才去的远站（每 14 天一班），封袋已含 1 册，满足“远站至少分到 1 册”的底线，不会一本都分不到。",
+        "待装散书第 1 本按边际减缺最大原则分配：装入前本站共 1 册，该册平均可减少 0.7872 名空手读者（=P(D>1)），在本轮各站候选中收益最大（同值时远站/线路顺序优先）。",
+        "缺书风险（各卡独立伯努利汇总）：缺1册概率 0.2546，缺2册概率 0.0000；P(至少缺1册)=0.2546，P(缺≥2册)=0.0000，期望缺书 0.2546 册；风险等级：中。"
+      ]
+    },
+    {
+      "stop": "loop-4",
+      "name": "青溪站",
+      "visit_interval_days": 7,
+      "far_biweekly": false,
+      "protected_floor_books": 0,
+      "bags": [
+        {
+          "bag_id": "BG-W07-03",
+          "books": 2,
+          "station": "loop-4",
+          "idempotency_key": "bag:BG-W07-03"
+        }
+      ],
+      "sealed_books": 2,
+      "loose_books_to_pack": 0,
+      "total_books_loaded": 2,
+      "card_count": 6,
+      "cards": [
+        {
+          "id": "van-154",
+          "p_borrow": 0.0,
+          "top_route": "return-handoff",
+          "top_confidence": 0.730445,
+          "review": true
+        },
+        {
+          "id": "van-155",
+          "p_borrow": 0.0,
+          "top_route": "return-handoff",
+          "top_confidence": 1.0,
+          "review": false
+        },
+        {
+          "id": "van-156",
+          "p_borrow": 1.0,
+          "top_route": "accessible-reading",
+          "top_confidence": 1.0,
+          "review": false
+        },
+        {
+          "id": "van-172",
+          "p_borrow": 0.0,
+          "top_route": "schedule-change",
+          "top_confidence": 0.999999,
+          "review": false
+        },
+        {
+          "id": "van-173",
+          "p_borrow": 0.650323,
+          "top_route": "accessible-reading",
+          "top_confidence": 0.650323,
+          "review": true
+        },
+        {
+          "id": "van-174",
+          "p_borrow": 0.39156,
+          "top_route": "schedule-change",
+          "top_confidence": 0.608438,
+          "review": true
+        }
+      ],
+      "demand": {
+        "expected_demand": 2.041884,
+        "distribution_note": "D_s ~ PoissonBinomial(p_i), cards independent"
+      },
+      "shortage_risk": {
+        "risk_level": "medium",
+        "risk_level_label": "中",
+        "thresholds": {
+          "high_p_shortage": 0.6,
+          "high_expected_shortage": 0.8,
+          "medium_p_shortage": 0.2,
+          "medium_expected_shortage": 0.3
+        },
+        "shortage_distribution": [
+          {
+            "shortage": 0,
+            "probability": 0.745359
+          },
+          {
+            "shortage": 1,
+            "probability": 0.254641
+          },
+          {
+            "shortage": 2,
+            "probability": 0.0
+          },
+          {
+            "shortage": 3,
+            "probability": 0.0
+          },
+          {
+            "shortage": 4,
+            "probability": 0.0
+          }
+        ],
+        "p_shortage": 0.254641,
+        "p_two_or_more_short": 0.0,
+        "expected_shortage": 0.254641,
+        "expected_empty_handed_readers": 0.254641,
+        "p_no_shortage": 0.745359
+      },
+      "allocation_steps": [],
+      "rationale": [
+        "封袋 2 册：BG-W07-03（2册），袋面站号均为 loop-4（青溪站），封袋书只能送袋上写的站，已作为锁定册数计入，不参与散书重排。",
+        "缺书风险（各卡独立伯努利汇总）：缺1册概率 0.2546；P(至少缺1册)=0.2546，P(缺≥2册)=0.0000，期望缺书 0.2546 册；风险等级：中。"
+      ]
+    },
+    {
+      "stop": "loop-5",
+      "name": "北岭站",
+      "visit_interval_days": 14,
+      "far_biweekly": true,
+      "protected_floor_books": 1,
+      "bags": [],
+      "sealed_books": 0,
+      "loose_books_to_pack": 2,
+      "total_books_loaded": 2,
+      "card_count": 6,
+      "cards": [
+        {
+          "id": "van-157",
+          "p_borrow": 0.0,
+          "top_route": "return-handoff",
+          "top_confidence": 0.730445,
+          "review": true
+        },
+        {
+          "id": "van-158",
+          "p_borrow": 0.650323,
+          "top_route": "accessible-reading",
+          "top_confidence": 0.650323,
+          "review": true
+        },
+        {
+          "id": "van-159",
+          "p_borrow": 0.999981,
+          "top_route": "accessible-reading",
+          "top_confidence": 0.999981,
+          "review": false
+        },
+        {
+          "id": "van-175",
+          "p_borrow": 1e-06,
+          "top_route": "schedule-change",
+          "top_confidence": 0.999992,
+          "review": false
+        },
+        {
+          "id": "van-176",
+          "p_borrow": 0.00015,
+          "top_route": "return-handoff",
+          "top_confidence": 0.993751,
+          "review": false
+        },
+        {
+          "id": "van-177",
+          "p_borrow": 0.39156,
+          "top_route": "schedule-change",
+          "top_confidence": 0.608438,
+          "review": true
+        }
+      ],
+      "demand": {
+        "expected_demand": 2.042015,
+        "distribution_note": "D_s ~ PoissonBinomial(p_i), cards independent"
+      },
+      "shortage_risk": {
+        "risk_level": "medium",
+        "risk_level_label": "中",
+        "thresholds": {
+          "high_p_shortage": 0.6,
+          "high_expected_shortage": 0.8,
+          "medium_p_shortage": 0.2,
+          "medium_expected_shortage": 0.3
+        },
+        "shortage_distribution": [
+          {
+            "shortage": 0,
+            "probability": 0.745284
+          },
+          {
+            "shortage": 1,
+            "probability": 0.254678
+          },
+          {
+            "shortage": 2,
+            "probability": 3.9e-05
+          },
+          {
+            "shortage": 3,
+            "probability": 0.0
+          },
+          {
+            "shortage": 4,
+            "probability": 0.0
+          }
+        ],
+        "p_shortage": 0.254716,
+        "p_two_or_more_short": 3.9e-05,
+        "expected_shortage": 0.254756,
+        "expected_empty_handed_readers": 0.254756,
+        "p_no_shortage": 0.745284
+      },
+      "allocation_steps": [
+        {
+          "phase": "far_floor",
+          "station": "loop-5",
+          "unit": 1,
+          "marginal_gain": 0.999996,
+          "load_before": 0,
+          "load_after": 1,
+          "rule": "隔周远站底线优先：封袋册数不足 1 册时先补底线"
+        },
+        {
+          "phase": "marginal_greedy",
+          "station": "loop-5",
+          "unit": 4,
+          "greedy_unit": 3,
+          "marginal_gain": 0.787265,
+          "all_gains": {
+            "loop-1": 0.254616,
+            "loop-2": 0.257526,
+            "loop-3": 0.787243,
+            "loop-4": 0.254641,
+            "loop-5": 0.787265,
+            "loop-6": 0.787242
+          },
+          "load_before": 1,
+          "load_after": 2,
+          "rule": "边际减缺最大：Δ(a)=P(D>a) 最大者得下一册；同值先远站、再按线路顺序"
+        }
+      ],
+      "rationale": [
+        "本站无封袋，0 册封袋数为 0，全部待装册来自散书重排。",
+        "本站为隔周才去的远站（每 14 天一班），封袋仅 0 册，低于 1 册底线，已在散书阶段优先补 1 册，保证出车时本站至少有 1 册。",
+        "底线补装第 1 本散书：装入前本站共 0 册，该册的边际减缺概率 P(需求>0)=1.0000，且为远站硬性底线。",
+        "待装散书第 2 本按边际减缺最大原则分配：装入前本站共 1 册，该册平均可减少 0.7873 名空手读者（=P(D>1)），在本轮各站候选中收益最大（同值时远站/线路顺序优先）。",
+        "缺书风险（各卡独立伯努利汇总）：缺1册概率 0.2547，缺2册概率 0.0000；P(至少缺1册)=0.2547，P(缺≥2册)=0.0000，期望缺书 0.2548 册；风险等级：中。"
+      ]
+    },
+    {
+      "stop": "loop-6",
+      "name": "柳镇站",
+      "visit_interval_days": 7,
+      "far_biweekly": false,
+      "protected_floor_books": 0,
+      "bags": [
+        {
+          "bag_id": "BG-W07-04",
+          "books": 1,
+          "station": "loop-6",
+          "idempotency_key": "bag:BG-W07-04"
+        }
+      ],
+      "sealed_books": 1,
+      "loose_books_to_pack": 0,
+      "total_books_loaded": 1,
+      "card_count": 6,
+      "cards": [
+        {
+          "id": "van-160",
+          "p_borrow": 0.0,
+          "top_route": "schedule-change",
+          "top_confidence": 1.0,
+          "review": false
+        },
+        {
+          "id": "van-161",
+          "p_borrow": 0.650323,
+          "top_route": "accessible-reading",
+          "top_confidence": 0.650323,
+          "review": true
+        },
+        {
+          "id": "van-162",
+          "p_borrow": 0.39156,
+          "top_route": "schedule-change",
+          "top_confidence": 0.608438,
+          "review": true
+        },
+        {
+          "id": "van-178",
+          "p_borrow": 0.0,
+          "top_route": "return-handoff",
+          "top_confidence": 0.730445,
+          "review": true
+        },
+        {
+          "id": "van-179",
+          "p_borrow": 0.0,
+          "top_route": "return-handoff",
+          "top_confidence": 1.0,
+          "review": false
+        },
+        {
+          "id": "van-180",
+          "p_borrow": 0.999999,
+          "top_route": "accessible-reading",
+          "top_confidence": 0.999999,
+          "review": false
+        }
+      ],
+      "demand": {
+        "expected_demand": 2.041883,
+        "distribution_note": "D_s ~ PoissonBinomial(p_i), cards independent"
+      },
+      "shortage_risk": {
+        "risk_level": "high",
+        "risk_level_label": "高",
+        "thresholds": {
+          "high_p_shortage": 0.6,
+          "high_expected_shortage": 0.8,
+          "medium_p_shortage": 0.2,
+          "medium_expected_shortage": 0.3
+        },
+        "shortage_distribution": [
+          {
+            "shortage": 0,
+            "probability": 0.212758
+          },
+          {
+            "shortage": 1,
+            "probability": 0.532602
+          },
+          {
+            "shortage": 2,
+            "probability": 0.254641
+          },
+          {
+            "shortage": 3,
+            "probability": 0.0
+          },
+          {
+            "shortage": 4,
+            "probability": 0.0
+          },
+          {
+            "shortage": 5,
+            "probability": 0.0
+          }
+        ],
+        "p_shortage": 0.787242,
+        "p_two_or_more_short": 0.254641,
+        "expected_shortage": 1.041884,
+        "expected_empty_handed_readers": 1.041884,
+        "p_no_shortage": 0.212758
+      },
+      "allocation_steps": [],
+      "rationale": [
+        "封袋 1 册：BG-W07-04（1册），袋面站号均为 loop-6（柳镇站），封袋书只能送袋上写的站，已作为锁定册数计入，不参与散书重排。",
+        "缺书风险（各卡独立伯努利汇总）：缺1册概率 0.5326，缺2册概率 0.2546；P(至少缺1册)=0.7872，P(缺≥2册)=0.2546，期望缺书 1.0419 册；风险等级：高。"
+      ]
+    }
+  ],
+  "totals": {
+    "stations": 6,
+    "todo_cards": 36,
+    "sealed_books": 6,
+    "loose_books_to_pack": 5,
+    "total_books_loaded": 11,
+    "delivered_books": 11,
+    "books_left_unloaded": 0,
+    "expected_demand": 12.256754,
+    "expected_shortage": 2.319445,
+    "expected_empty_handed_readers": 2.319445,
+    "p_all_stations_no_shortage": 0.048753,
+    "p_any_station_shortage": 0.951247,
+    "far_station_coverage": [
+      {
+        "stop": "loop-3",
+        "name": "白鹭洲站",
+        "visit_interval_days": 14,
+        "total_books_loaded": 2,
+        "floor": 1,
+        "covered": true
+      },
+      {
+        "stop": "loop-5",
+        "name": "北岭站",
+        "visit_interval_days": 14,
+        "total_books_loaded": 2,
+        "floor": 1,
+        "covered": true
+      }
+    ]
+  },
+  "invariants": {
+    "classifier_approved": true,
+    "bag_stations_respected": true,
+    "sealed_counts_match_bags": true,
+    "loose_uses_reconciled_budget": true,
+    "loaded_within_delivered_supply": true,
+    "far_station_floor_satisfied": true,
+    "no_negative_or_duplicate_deduction": true,
+    "feasible": true
+  },
+  "input_hashes": {
+    "observations_sha256": "b3f70908dd3a18a5ef8231cb1003cd49ca7795eb5f9c5cf5db18d2b9e72915d6",
+    "scenario_sha256": "eb2ffdee9d66dc1862de8afc2be338534a00f20ee4edd067851e6413e8535442"
+  },
+  "packing_ledger": {
+    "snapshot": {
+      "capacity": 11,
+      "committed": 11,
+      "remaining": 0,
+      "invariant_held": true,
+      "unique_deductions": 7,
+      "dedupe_hits": 7,
+      "rejected_overpack": 0,
+      "entries": [
+        {
+          "key": "bag:BG-W07-01",
+          "kind": "sealed_bag",
+          "station": "loop-1",
+          "books": 2,
+          "bag_id": "BG-W07-01",
+          "sequence": 1
+        },
+        {
+          "key": "bag:BG-W07-02",
+          "kind": "sealed_bag",
+          "station": "loop-3",
+          "books": 1,
+          "bag_id": "BG-W07-02",
+          "sequence": 2
+        },
+        {
+          "key": "bag:BG-W07-03",
+          "kind": "sealed_bag",
+          "station": "loop-4",
+          "books": 2,
+          "bag_id": "BG-W07-03",
+          "sequence": 3
+        },
+        {
+          "key": "bag:BG-W07-04",
+          "kind": "sealed_bag",
+          "station": "loop-6",
+          "books": 1,
+          "bag_id": "BG-W07-04",
+          "sequence": 4
+        },
+        {
+          "key": "loose:loading-W07-20261206:loop-2",
+          "kind": "loose_load",
+          "station": "loop-2",
+          "books": 2,
+          "bag_id": null,
+          "sequence": 5
+        },
+        {
+          "key": "loose:loading-W07-20261206:loop-3",
+          "kind": "loose_load",
+          "station": "loop-3",
+          "books": 1,
+          "bag_id": null,
+          "sequence": 6
+        },
+        {
+          "key": "loose:loading-W07-20261206:loop-5",
+          "kind": "loose_load",
+          "station": "loop-5",
+          "books": 2,
+          "bag_id": null,
+          "sequence": 7
+        }
+      ]
+    },
+    "call_log": [
+      {
+        "key": "bag:BG-W07-01",
+        "kind": "sealed_bag",
+        "station": "loop-1",
+        "books": 2,
+        "bag_id": "BG-W07-01",
+        "attempt": 1,
+        "replayed": false,
+        "committed_after": 2,
+        "ok": true,
+        "error": null
+      },
+      {
+        "key": "bag:BG-W07-01",
+        "kind": "sealed_bag",
+        "station": "loop-1",
+        "books": 2,
+        "bag_id": "BG-W07-01",
+        "attempt": 2,
+        "replayed": true,
+        "committed_after": 2,
+        "ok": true,
+        "error": null
+      },
+      {
+        "key": "bag:BG-W07-02",
+        "kind": "sealed_bag",
+        "station": "loop-3",
+        "books": 1,
+        "bag_id": "BG-W07-02",
+        "attempt": 1,
+        "replayed": false,
+        "committed_after": 3,
+        "ok": true,
+        "error": null
+      },
+      {
+        "key": "bag:BG-W07-02",
+        "kind": "sealed_bag",
+        "station": "loop-3",
+        "books": 1,
+        "bag_id": "BG-W07-02",
+        "attempt": 2,
+        "replayed": true,
+        "committed_after": 3,
+        "ok": true,
+        "error": null
+      },
+      {
+        "key": "bag:BG-W07-03",
+        "kind": "sealed_bag",
+        "station": "loop-4",
+        "books": 2,
+        "bag_id": "BG-W07-03",
+        "attempt": 1,
+        "replayed": false,
+        "committed_after": 5,
+        "ok": true,
+        "error": null
+      },
+      {
+        "key": "bag:BG-W07-03",
+        "kind": "sealed_bag",
+        "station": "loop-4",
+        "books": 2,
+        "bag_id": "BG-W07-03",
+        "attempt": 2,
+        "replayed": true,
+        "committed_after": 5,
+        "ok": true,
+        "error": null
+      },
+      {
+        "key": "bag:BG-W07-04",
+        "kind": "sealed_bag",
+        "station": "loop-6",
+        "books": 1,
+        "bag_id": "BG-W07-04",
+        "attempt": 1,
+        "replayed": false,
+        "committed_after": 6,
+        "ok": true,
+        "error": null
+      },
+      {
+        "key": "bag:BG-W07-04",
+        "kind": "sealed_bag",
+        "station": "loop-6",
+        "books": 1,
+        "bag_id": "BG-W07-04",
+        "attempt": 2,
+        "replayed": true,
+        "committed_after": 6,
+        "ok": true,
+        "error": null
+      },
+      {
+        "key": "loose:loading-W07-20261206:loop-2",
+        "kind": "loose_load",
+        "station": "loop-2",
+        "books": 2,
+        "bag_id": null,
+        "attempt": 1,
+        "replayed": false,
+        "committed_after": 8,
+        "ok": true,
+        "error": null
+      },
+      {
+        "key": "loose:loading-W07-20261206:loop-2",
+        "kind": "loose_load",
+        "station": "loop-2",
+        "books": 2,
+        "bag_id": null,
+        "attempt": 2,
+        "replayed": true,
+        "committed_after": 8,
+        "ok": true,
+        "error": null
+      },
+      {
+        "key": "loose:loading-W07-20261206:loop-3",
+        "kind": "loose_load",
+        "station": "loop-3",
+        "books": 1,
+        "bag_id": null,
+        "attempt": 1,
+        "replayed": false,
+        "committed_after": 9,
+        "ok": true,
+        "error": null
+      },
+      {
+        "key": "loose:loading-W07-20261206:loop-3",
+        "kind": "loose_load",
+        "station": "loop-3",
+        "books": 1,
+        "bag_id": null,
+        "attempt": 2,
+        "replayed": true,
+        "committed_after": 9,
+        "ok": true,
+        "error": null
+      },
+      {
+        "key": "loose:loading-W07-20261206:loop-5",
+        "kind": "loose_load",
+        "station": "loop-5",
+        "books": 2,
+        "bag_id": null,
+        "attempt": 1,
+        "replayed": false,
+        "committed_after": 11,
+        "ok": true,
+        "error": null
+      },
+      {
+        "key": "loose:loading-W07-20261206:loop-5",
+        "kind": "loose_load",
+        "station": "loop-5",
+        "books": 2,
+        "bag_id": null,
+        "attempt": 2,
+        "replayed": true,
+        "committed_after": 11,
+        "ok": true,
+        "error": null
+      }
+    ],
+    "replay_calls": [
+      {
+        "event": "sealed_bag",
+        "bag_id": "BG-W07-01",
+        "key": "bag:BG-W07-01",
+        "replayed": false,
+        "entry": {
+          "key": "bag:BG-W07-01",
+          "kind": "sealed_bag",
+          "station": "loop-1",
+          "books": 2,
+          "bag_id": "BG-W07-01",
+          "sequence": 1
+        },
+        "committed": 2,
+        "remaining": 9
+      },
+      {
+        "event": "sealed_bag",
+        "bag_id": "BG-W07-01",
+        "key": "bag:BG-W07-01",
+        "replayed": true,
+        "entry": {
+          "key": "bag:BG-W07-01",
+          "kind": "sealed_bag",
+          "station": "loop-1",
+          "books": 2,
+          "bag_id": "BG-W07-01",
+          "sequence": 1
+        },
+        "committed": 2,
+        "remaining": 9
+      },
+      {
+        "event": "sealed_bag",
+        "bag_id": "BG-W07-02",
+        "key": "bag:BG-W07-02",
+        "replayed": false,
+        "entry": {
+          "key": "bag:BG-W07-02",
+          "kind": "sealed_bag",
+          "station": "loop-3",
+          "books": 1,
+          "bag_id": "BG-W07-02",
+          "sequence": 2
+        },
+        "committed": 3,
+        "remaining": 8
+      },
+      {
+        "event": "sealed_bag",
+        "bag_id": "BG-W07-02",
+        "key": "bag:BG-W07-02",
+        "replayed": true,
+        "entry": {
+          "key": "bag:BG-W07-02",
+          "kind": "sealed_bag",
+          "station": "loop-3",
+          "books": 1,
+          "bag_id": "BG-W07-02",
+          "sequence": 2
+        },
+        "committed": 3,
+        "remaining": 8
+      },
+      {
+        "event": "sealed_bag",
+        "bag_id": "BG-W07-03",
+        "key": "bag:BG-W07-03",
+        "replayed": false,
+        "entry": {
+          "key": "bag:BG-W07-03",
+          "kind": "sealed_bag",
+          "station": "loop-4",
+          "books": 2,
+          "bag_id": "BG-W07-03",
+          "sequence": 3
+        },
+        "committed": 5,
+        "remaining": 6
+      },
+      {
+        "event": "sealed_bag",
+        "bag_id": "BG-W07-03",
+        "key": "bag:BG-W07-03",
+        "replayed": true,
+        "entry": {
+          "key": "bag:BG-W07-03",
+          "kind": "sealed_bag",
+          "station": "loop-4",
+          "books": 2,
+          "bag_id": "BG-W07-03",
+          "sequence": 3
+        },
+        "committed": 5,
+        "remaining": 6
+      },
+      {
+        "event": "sealed_bag",
+        "bag_id": "BG-W07-04",
+        "key": "bag:BG-W07-04",
+        "replayed": false,
+        "entry": {
+          "key": "bag:BG-W07-04",
+          "kind": "sealed_bag",
+          "station": "loop-6",
+          "books": 1,
+          "bag_id": "BG-W07-04",
+          "sequence": 4
+        },
+        "committed": 6,
+        "remaining": 5
+      },
+      {
+        "event": "sealed_bag",
+        "bag_id": "BG-W07-04",
+        "key": "bag:BG-W07-04",
+        "replayed": true,
+        "entry": {
+          "key": "bag:BG-W07-04",
+          "kind": "sealed_bag",
+          "station": "loop-6",
+          "books": 1,
+          "bag_id": "BG-W07-04",
+          "sequence": 4
+        },
+        "committed": 6,
+        "remaining": 5
+      },
+      {
+        "event": "loose_load",
+        "station": "loop-2",
+        "key": "loose:loading-W07-20261206:loop-2",
+        "replayed": false,
+        "entry": {
+          "key": "loose:loading-W07-20261206:loop-2",
+          "kind": "loose_load",
+          "station": "loop-2",
+          "books": 2,
+          "bag_id": null,
+          "sequence": 5
+        },
+        "committed": 8,
+        "remaining": 3
+      },
+      {
+        "event": "loose_load",
+        "station": "loop-2",
+        "key": "loose:loading-W07-20261206:loop-2",
+        "replayed": true,
+        "entry": {
+          "key": "loose:loading-W07-20261206:loop-2",
+          "kind": "loose_load",
+          "station": "loop-2",
+          "books": 2,
+          "bag_id": null,
+          "sequence": 5
+        },
+        "committed": 8,
+        "remaining": 3
+      },
+      {
+        "event": "loose_load",
+        "station": "loop-3",
+        "key": "loose:loading-W07-20261206:loop-3",
+        "replayed": false,
+        "entry": {
+          "key": "loose:loading-W07-20261206:loop-3",
+          "kind": "loose_load",
+          "station": "loop-3",
+          "books": 1,
+          "bag_id": null,
+          "sequence": 6
+        },
+        "committed": 9,
+        "remaining": 2
+      },
+      {
+        "event": "loose_load",
+        "station": "loop-3",
+        "key": "loose:loading-W07-20261206:loop-3",
+        "replayed": true,
+        "entry": {
+          "key": "loose:loading-W07-20261206:loop-3",
+          "kind": "loose_load",
+          "station": "loop-3",
+          "books": 1,
+          "bag_id": null,
+          "sequence": 6
+        },
+        "committed": 9,
+        "remaining": 2
+      },
+      {
+        "event": "loose_load",
+        "station": "loop-5",
+        "key": "loose:loading-W07-20261206:loop-5",
+        "replayed": false,
+        "entry": {
+          "key": "loose:loading-W07-20261206:loop-5",
+          "kind": "loose_load",
+          "station": "loop-5",
+          "books": 2,
+          "bag_id": null,
+          "sequence": 7
+        },
+        "committed": 11,
+        "remaining": 0
+      },
+      {
+        "event": "loose_load",
+        "station": "loop-5",
+        "key": "loose:loading-W07-20261206:loop-5",
+        "replayed": true,
+        "entry": {
+          "key": "loose:loading-W07-20261206:loop-5",
+          "kind": "loose_load",
+          "station": "loop-5",
+          "books": 2,
+          "bag_id": null,
+          "sequence": 7
+        },
+        "committed": 11,
+        "remaining": 0
+      }
+    ],
+    "concurrency_self_check": {
+      "threads": 16,
+      "capacity": 17,
+      "committed": 17,
+      "remaining": 0,
+      "unique_book_deductions": 16,
+      "dedupe_retry_hits": 30,
+      "overpack_rejections": 1,
+      "invariant_held": true,
+      "retry_deduplicated": true,
+      "errors": [],
+      "expected_min_unique_keys": 17
+    }
+  }
+}

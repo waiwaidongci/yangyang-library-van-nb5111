@@ -1,0 +1,517 @@
+{
+  "report_schema": "shizhu-large-print-loading-readback/v1",
+  "scenario_id": "loading-W07-20261206",
+  "run_date": "2026-12-06",
+  "input_hashes": {
+    "observations_sha256": "b3f70908dd3a18a5ef8231cb1003cd49ca7795eb5f9c5cf5db18d2b9e72915d6",
+    "scenario_sha256": "eb2ffdee9d66dc1862de8afc2be338534a00f20ee4edd067851e6413e8535442"
+  },
+  "ledger_snapshot": {
+    "capacity": 11,
+    "committed": 11,
+    "remaining": 0,
+    "invariant_held": true,
+    "unique_deductions": 7,
+    "dedupe_hits": 7,
+    "rejected_overpack": 0,
+    "entries": [
+      {
+        "key": "bag:BG-W07-01",
+        "kind": "sealed_bag",
+        "station": "loop-1",
+        "books": 2,
+        "bag_id": "BG-W07-01",
+        "sequence": 1
+      },
+      {
+        "key": "bag:BG-W07-02",
+        "kind": "sealed_bag",
+        "station": "loop-3",
+        "books": 1,
+        "bag_id": "BG-W07-02",
+        "sequence": 2
+      },
+      {
+        "key": "bag:BG-W07-03",
+        "kind": "sealed_bag",
+        "station": "loop-4",
+        "books": 2,
+        "bag_id": "BG-W07-03",
+        "sequence": 3
+      },
+      {
+        "key": "bag:BG-W07-04",
+        "kind": "sealed_bag",
+        "station": "loop-6",
+        "books": 1,
+        "bag_id": "BG-W07-04",
+        "sequence": 4
+      },
+      {
+        "key": "loose:loading-W07-20261206:loop-2",
+        "kind": "loose_load",
+        "station": "loop-2",
+        "books": 2,
+        "bag_id": null,
+        "sequence": 5
+      },
+      {
+        "key": "loose:loading-W07-20261206:loop-3",
+        "kind": "loose_load",
+        "station": "loop-3",
+        "books": 1,
+        "bag_id": null,
+        "sequence": 6
+      },
+      {
+        "key": "loose:loading-W07-20261206:loop-5",
+        "kind": "loose_load",
+        "station": "loop-5",
+        "books": 2,
+        "bag_id": null,
+        "sequence": 7
+      }
+    ]
+  },
+  "call_log": [
+    {
+      "key": "bag:BG-W07-01",
+      "kind": "sealed_bag",
+      "station": "loop-1",
+      "books": 2,
+      "bag_id": "BG-W07-01",
+      "attempt": 1,
+      "replayed": false,
+      "committed_after": 2,
+      "ok": true,
+      "error": null
+    },
+    {
+      "key": "bag:BG-W07-01",
+      "kind": "sealed_bag",
+      "station": "loop-1",
+      "books": 2,
+      "bag_id": "BG-W07-01",
+      "attempt": 2,
+      "replayed": true,
+      "committed_after": 2,
+      "ok": true,
+      "error": null
+    },
+    {
+      "key": "bag:BG-W07-02",
+      "kind": "sealed_bag",
+      "station": "loop-3",
+      "books": 1,
+      "bag_id": "BG-W07-02",
+      "attempt": 1,
+      "replayed": false,
+      "committed_after": 3,
+      "ok": true,
+      "error": null
+    },
+    {
+      "key": "bag:BG-W07-02",
+      "kind": "sealed_bag",
+      "station": "loop-3",
+      "books": 1,
+      "bag_id": "BG-W07-02",
+      "attempt": 2,
+      "replayed": true,
+      "committed_after": 3,
+      "ok": true,
+      "error": null
+    },
+    {
+      "key": "bag:BG-W07-03",
+      "kind": "sealed_bag",
+      "station": "loop-4",
+      "books": 2,
+      "bag_id": "BG-W07-03",
+      "attempt": 1,
+      "replayed": false,
+      "committed_after": 5,
+      "ok": true,
+      "error": null
+    },
+    {
+      "key": "bag:BG-W07-03",
+      "kind": "sealed_bag",
+      "station": "loop-4",
+      "books": 2,
+      "bag_id": "BG-W07-03",
+      "attempt": 2,
+      "replayed": true,
+      "committed_after": 5,
+      "ok": true,
+      "error": null
+    },
+    {
+      "key": "bag:BG-W07-04",
+      "kind": "sealed_bag",
+      "station": "loop-6",
+      "books": 1,
+      "bag_id": "BG-W07-04",
+      "attempt": 1,
+      "replayed": false,
+      "committed_after": 6,
+      "ok": true,
+      "error": null
+    },
+    {
+      "key": "bag:BG-W07-04",
+      "kind": "sealed_bag",
+      "station": "loop-6",
+      "books": 1,
+      "bag_id": "BG-W07-04",
+      "attempt": 2,
+      "replayed": true,
+      "committed_after": 6,
+      "ok": true,
+      "error": null
+    },
+    {
+      "key": "loose:loading-W07-20261206:loop-2",
+      "kind": "loose_load",
+      "station": "loop-2",
+      "books": 2,
+      "bag_id": null,
+      "attempt": 1,
+      "replayed": false,
+      "committed_after": 8,
+      "ok": true,
+      "error": null
+    },
+    {
+      "key": "loose:loading-W07-20261206:loop-2",
+      "kind": "loose_load",
+      "station": "loop-2",
+      "books": 2,
+      "bag_id": null,
+      "attempt": 2,
+      "replayed": true,
+      "committed_after": 8,
+      "ok": true,
+      "error": null
+    },
+    {
+      "key": "loose:loading-W07-20261206:loop-3",
+      "kind": "loose_load",
+      "station": "loop-3",
+      "books": 1,
+      "bag_id": null,
+      "attempt": 1,
+      "replayed": false,
+      "committed_after": 9,
+      "ok": true,
+      "error": null
+    },
+    {
+      "key": "loose:loading-W07-20261206:loop-3",
+      "kind": "loose_load",
+      "station": "loop-3",
+      "books": 1,
+      "bag_id": null,
+      "attempt": 2,
+      "replayed": true,
+      "committed_after": 9,
+      "ok": true,
+      "error": null
+    },
+    {
+      "key": "loose:loading-W07-20261206:loop-5",
+      "kind": "loose_load",
+      "station": "loop-5",
+      "books": 2,
+      "bag_id": null,
+      "attempt": 1,
+      "replayed": false,
+      "committed_after": 11,
+      "ok": true,
+      "error": null
+    },
+    {
+      "key": "loose:loading-W07-20261206:loop-5",
+      "kind": "loose_load",
+      "station": "loop-5",
+      "books": 2,
+      "bag_id": null,
+      "attempt": 2,
+      "replayed": true,
+      "committed_after": 11,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "replay_calls": [
+    {
+      "event": "sealed_bag",
+      "bag_id": "BG-W07-01",
+      "key": "bag:BG-W07-01",
+      "replayed": false,
+      "entry": {
+        "key": "bag:BG-W07-01",
+        "kind": "sealed_bag",
+        "station": "loop-1",
+        "books": 2,
+        "bag_id": "BG-W07-01",
+        "sequence": 1
+      },
+      "committed": 2,
+      "remaining": 9
+    },
+    {
+      "event": "sealed_bag",
+      "bag_id": "BG-W07-01",
+      "key": "bag:BG-W07-01",
+      "replayed": true,
+      "entry": {
+        "key": "bag:BG-W07-01",
+        "kind": "sealed_bag",
+        "station": "loop-1",
+        "books": 2,
+        "bag_id": "BG-W07-01",
+        "sequence": 1
+      },
+      "committed": 2,
+      "remaining": 9
+    },
+    {
+      "event": "sealed_bag",
+      "bag_id": "BG-W07-02",
+      "key": "bag:BG-W07-02",
+      "replayed": false,
+      "entry": {
+        "key": "bag:BG-W07-02",
+        "kind": "sealed_bag",
+        "station": "loop-3",
+        "books": 1,
+        "bag_id": "BG-W07-02",
+        "sequence": 2
+      },
+      "committed": 3,
+      "remaining": 8
+    },
+    {
+      "event": "sealed_bag",
+      "bag_id": "BG-W07-02",
+      "key": "bag:BG-W07-02",
+      "replayed": true,
+      "entry": {
+        "key": "bag:BG-W07-02",
+        "kind": "sealed_bag",
+        "station": "loop-3",
+        "books": 1,
+        "bag_id": "BG-W07-02",
+        "sequence": 2
+      },
+      "committed": 3,
+      "remaining": 8
+    },
+    {
+      "event": "sealed_bag",
+      "bag_id": "BG-W07-03",
+      "key": "bag:BG-W07-03",
+      "replayed": false,
+      "entry": {
+        "key": "bag:BG-W07-03",
+        "kind": "sealed_bag",
+        "station": "loop-4",
+        "books": 2,
+        "bag_id": "BG-W07-03",
+        "sequence": 3
+      },
+      "committed": 5,
+      "remaining": 6
+    },
+    {
+      "event": "sealed_bag",
+      "bag_id": "BG-W07-03",
+      "key": "bag:BG-W07-03",
+      "replayed": true,
+      "entry": {
+        "key": "bag:BG-W07-03",
+        "kind": "sealed_bag",
+        "station": "loop-4",
+        "books": 2,
+        "bag_id": "BG-W07-03",
+        "sequence": 3
+      },
+      "committed": 5,
+      "remaining": 6
+    },
+    {
+      "event": "sealed_bag",
+      "bag_id": "BG-W07-04",
+      "key": "bag:BG-W07-04",
+      "replayed": false,
+      "entry": {
+        "key": "bag:BG-W07-04",
+        "kind": "sealed_bag",
+        "station": "loop-6",
+        "books": 1,
+        "bag_id": "BG-W07-04",
+        "sequence": 4
+      },
+      "committed": 6,
+      "remaining": 5
+    },
+    {
+      "event": "sealed_bag",
+      "bag_id": "BG-W07-04",
+      "key": "bag:BG-W07-04",
+      "replayed": true,
+      "entry": {
+        "key": "bag:BG-W07-04",
+        "kind": "sealed_bag",
+        "station": "loop-6",
+        "books": 1,
+        "bag_id": "BG-W07-04",
+        "sequence": 4
+      },
+      "committed": 6,
+      "remaining": 5
+    },
+    {
+      "event": "loose_load",
+      "station": "loop-2",
+      "key": "loose:loading-W07-20261206:loop-2",
+      "replayed": false,
+      "entry": {
+        "key": "loose:loading-W07-20261206:loop-2",
+        "kind": "loose_load",
+        "station": "loop-2",
+        "books": 2,
+        "bag_id": null,
+        "sequence": 5
+      },
+      "committed": 8,
+      "remaining": 3
+    },
+    {
+      "event": "loose_load",
+      "station": "loop-2",
+      "key": "loose:loading-W07-20261206:loop-2",
+      "replayed": true,
+      "entry": {
+        "key": "loose:loading-W07-20261206:loop-2",
+        "kind": "loose_load",
+        "station": "loop-2",
+        "books": 2,
+        "bag_id": null,
+        "sequence": 5
+      },
+      "committed": 8,
+      "remaining": 3
+    },
+    {
+      "event": "loose_load",
+      "station": "loop-3",
+      "key": "loose:loading-W07-20261206:loop-3",
+      "replayed": false,
+      "entry": {
+        "key": "loose:loading-W07-20261206:loop-3",
+        "kind": "loose_load",
+        "station": "loop-3",
+        "books": 1,
+        "bag_id": null,
+        "sequence": 6
+      },
+      "committed": 9,
+      "remaining": 2
+    },
+    {
+      "event": "loose_load",
+      "station": "loop-3",
+      "key": "loose:loading-W07-20261206:loop-3",
+      "replayed": true,
+      "entry": {
+        "key": "loose:loading-W07-20261206:loop-3",
+        "kind": "loose_load",
+        "station": "loop-3",
+        "books": 1,
+        "bag_id": null,
+        "sequence": 6
+      },
+      "committed": 9,
+      "remaining": 2
+    },
+    {
+      "event": "loose_load",
+      "station": "loop-5",
+      "key": "loose:loading-W07-20261206:loop-5",
+      "replayed": false,
+      "entry": {
+        "key": "loose:loading-W07-20261206:loop-5",
+        "kind": "loose_load",
+        "station": "loop-5",
+        "books": 2,
+        "bag_id": null,
+        "sequence": 7
+      },
+      "committed": 11,
+      "remaining": 0
+    },
+    {
+      "event": "loose_load",
+      "station": "loop-5",
+      "key": "loose:loading-W07-20261206:loop-5",
+      "replayed": true,
+      "entry": {
+        "key": "loose:loading-W07-20261206:loop-5",
+        "kind": "loose_load",
+        "station": "loop-5",
+        "books": 2,
+        "bag_id": null,
+        "sequence": 7
+      },
+      "committed": 11,
+      "remaining": 0
+    }
+  ],
+  "concurrency_self_check": {
+    "threads": 16,
+    "capacity": 17,
+    "committed": 17,
+    "remaining": 0,
+    "unique_book_deductions": 16,
+    "dedupe_retry_hits": 30,
+    "overpack_rejections": 1,
+    "invariant_held": true,
+    "retry_deduplicated": true,
+    "errors": [],
+    "expected_min_unique_keys": 17
+  },
+  "final_allocation": {
+    "loop-1": {
+      "sealed_books": 2,
+      "loose_books_to_pack": 0,
+      "total_books_loaded": 2
+    },
+    "loop-2": {
+      "sealed_books": 0,
+      "loose_books_to_pack": 2,
+      "total_books_loaded": 2
+    },
+    "loop-3": {
+      "sealed_books": 1,
+      "loose_books_to_pack": 1,
+      "total_books_loaded": 2
+    },
+    "loop-4": {
+      "sealed_books": 2,
+      "loose_books_to_pack": 0,
+      "total_books_loaded": 2
+    },
+    "loop-5": {
+      "sealed_books": 0,
+      "loose_books_to_pack": 2,
+      "total_books_loaded": 2
+    },
+    "loop-6": {
+      "sealed_books": 1,
+      "loose_books_to_pack": 0,
+      "total_books_loaded": 1
+    }
+  }
+}
